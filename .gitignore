@@ -1,0 +1,40 @@
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+*.cache
+*.zip
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.idea/
+.vscode/
+
+# Large raw assets and archives
+allpdf-part*.zip
+大模型综合项目二.zip
+
+# Local runtime and processed data
+大模型综合项目二/data/**
+!大模型综合项目二/data/
+!大模型综合项目二/data/README.md
+
+# Model weights and checkpoints
+大模型综合项目二/**/checkpoint-*/
+大模型综合项目二/**/output/
+大模型综合项目二/**/output/**
+大模型综合项目二/**/saves/
+大模型综合项目二/**/saves/**
+大模型综合项目二/**/adapters/
+大模型综合项目二/**/adapters/**
+大模型综合项目二/**/*.bin
+大模型综合项目二/**/*.safetensors
+大模型综合项目二/**/*.pt
+大模型综合项目二/**/*.onnx
+大模型综合项目二/**/*.npy
+
+# Generated evaluation and intermediate files
+大模型综合项目二/data/test/output.json
